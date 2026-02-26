@@ -154,7 +154,11 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="AreaCalculater.cpp" />
     <ClCompile Include="ConsoleApp.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AreaCalculater.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

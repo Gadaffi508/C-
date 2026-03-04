@@ -156,9 +156,11 @@
   <ItemGroup>
     <ClCompile Include="AreaCalculater.cpp" />
     <ClCompile Include="ConsoleApp.cpp" />
+    <ClCompile Include="PointerClass\PointerWorkOne.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="AreaCalculater.h" />
+    <ClInclude Include="PointerClass\PointerWorkOne.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
